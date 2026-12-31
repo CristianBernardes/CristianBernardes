@@ -54,7 +54,7 @@ Sou especialista em PHP, do 5 ao 8.4, e já levei Java, Node.js, Python, Go e Fl
 | Período | Função | Onde |
 |---|---|---|
 | Mar 2020 – hoje | **Fundador e Engenheiro de Software**: consultoria, software sob encomenda, IA aplicada e produtos próprios | [ScriptSavvy](https://scriptsavvy.com.br) |
-| Jul 2026 – hoje | **Consultor Especialista em Gestão e Liderança e Desenvolvedor Python**: governança, automação e soluções com IA | Capco (Wipro Group), alocado na Petrobras |
+| Jul 2026 · temporário | **Consultor Especialista em Gestão e Liderança e Desenvolvedor Python**: governança, automação e soluções com IA | Capco (Wipro Group), alocado na Petrobras |
 | Jul 2025 – Mai 2026 | **Especialista Desenvolvedor Node.js**: pagamentos e checkout em alta escala, com Kafka, antifraude e Pix | Meta, alocado na MadeiraMadeira |
 | Out 2024 – Jun 2025 | **Especialista Master PHP e Coordenador de Operações Técnicas**: modernização do EPROC, sistema de processo judicial eletrônico | Spassu, alocado no TJRJ |
 | Abr 2023 – Out 2024 | **Desenvolvedor PHP Sênior**: Portal de Financiamento Externo, integrado ao Banco Central | First Decision, alocado no Ministério da Economia |
