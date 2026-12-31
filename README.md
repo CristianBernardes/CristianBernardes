@@ -1,119 +1,84 @@
+<a href="https://scriptsavvy.com.br/curriculo"><img src="assets/capa.svg" width="100%" alt="Cristian Bernardes, Engenheiro de Software Sênior. Especialista em PHP, multilinguagem por prática e IA aplicada. 20 anos em sistemas que não podem parar."></a>
+
 <div align="center">
 
-# Olá, eu sou o Cristian Bernardes 👋
+*"Não temas, porque eu sou contigo… eu te fortaleço, e te ajudo, e te sustento."*<br>
+**Isaías 41:10**
 
-## ✨ *"Não temas, porque eu sou contigo… eu te fortaleço, e te ajudo, e te sustento."*
-**— Isaías 41:10**
+[![Currículo completo](https://img.shields.io/badge/Curr%C3%ADculo_completo-F2B544?style=for-the-badge)](https://scriptsavvy.com.br/curriculo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0E2A2F?style=for-the-badge)](https://www.linkedin.com/in/cristian-bernardes/)
+[![E-mail](https://img.shields.io/badge/E--mail-0E2A2F?style=for-the-badge)](mailto:cristian.aob@gmail.com)
 
-<br>
-
-### Engenheiro de Software Especialista · Java/Spring Boot · PHP/Laravel · Sistemas Distribuídos · IA Aplicada
-
-*20 anos transformando problemas complexos em código limpo, testado e que dura.*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristian-bernardes/)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cristian.aob@gmail.com)
+Varginha, MG · atuação remota
 
 </div>
 
----
+## O que eu resolvo
 
-## 👨‍💻 Sobre mim
+| Quando o problema é | O que já fiz |
+|---|---|
+| **Pagamento que não pode falhar** | Checkout, antifraude e Pix em alta escala, com Kafka, idempotência e reconciliação, na MadeiraMadeira |
+| **Legado que ninguém quer tocar** | Modernização do EPROC, sistema de processo judicial eletrônico, no TJRJ, com refatoração de regras presas no banco para PHP moderno e testável |
+| **Integração com o governo** | Portal ligado ao Banco Central, no Ministério da Economia, e emissão de NFS-e e NF-e direto na SEFIN e na SEFAZ |
+| **IA que precisa ir além da demonstração** | Agentes, RAG e MCP, e um serviço em Go que orquestra modelos de IA dentro do VS Code, na Petrobras |
+| **Time que precisa de direção** | Liderança de squad, code review, mentoria e entrevistas técnicas |
 
-Engenheiro de software especialista desde 2006, com atuação em **Java (Spring Boot)**, **PHP (Laravel, Livewire)**, **Node.js/TypeScript (NestJS)**, **Python (FastAPI)**, **Go** e **Flutter**. Escolho a tecnologia certa para cada problema e aplico Clean Code, SOLID e Design Patterns no dia a dia.
+Sou especialista em PHP, do 5 ao 8.4, e já levei Java, Node.js, Python, Go e Flutter para projetos reais. A linguagem muda. Arquitetura, código limpo e testes ficam.
 
-Uso IA generativa (LLMs, agentes, RAG e MCP) como ferramenta diária de engenharia e mantenho um laboratório local de IA para estudo e experimentação.
+## Produtos que criei
 
-| 🗓️ **20 anos** | 🚀 **2 produtos próprios** | 🖥️ **Lab de IA local** |
-|:---:|:---:|:---:|
-| de experiência desde 2006 | SorteLab e Flow Saboteurs | RTX 5090 · LLMs locais · Agentes · RAG |
+### [EmiteJá Fiscal](https://emitejafiscal.com.br)
 
-📍 Varginha, MG, Brasil · atuação remota
+**NFS-e Nacional e NF-e no mesmo lugar.** SaaS no ar, idealizado, desenhado e desenvolvido por mim, de ponta a ponta.
 
----
+- Emite direto na SEFIN Nacional e na SEFAZ
+- Protege contra nota duplicada e explica a recusa do governo em português
+- Preparado para a reforma tributária, com IBS e CBS
 
-## 💻 Stack técnica
+### [SorteLab](https://play.google.com/store/apps/details?id=com.scriptsavvy.sortelab)
 
-**Back-end**<br>
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Livewire](https://img.shields.io/badge/Livewire-FB70A9?style=for-the-badge&logo=livewire&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+**Análise estatística de loterias, na Google Play.** App em Flutter com quatro serviços por trás, em Laravel, FastAPI e Go, e atualização em tempo real por MQTT.
 
-**Mobile e front-end**<br>
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+**Em breve:** Flow Saboteurs, jogo de gestão e Kanban com métricas reais de fluxo.
 
-**Dados**<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+## Código aberto
 
-**Mensageria e tempo real**<br>
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![AWS SQS](https://img.shields.io/badge/AWS_SQS-FF9900?style=for-the-badge&logo=amazonsqs&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
-![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| **[Nota Rejeitada](https://github.com/CristianBernardes/nfse-rejeicoes-claude-plugin)** | Plugin do Claude Code que explica em português por que a NFS-e Nacional foi rejeitada e como corrigir | Claude Code · JSON |
+| **[AgentOffice Microservice](https://github.com/CristianBernardes/agent-office-microservice)** | Escritório de TI simulado por agentes de IA, com 27 cargos que debatem, decidem e documentam em tempo real | Python · FastAPI · Go · Svelte 5 · Kafka · MQTT |
+| **[Andes](https://github.com/CristianBernardes/andes)** | Ponte entre o GitHub Copilot e os modelos do Ollama, que evita contexto cortado e trata as quedas | Go · Docker |
 
-**Cloud e DevOps**<br>
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Kong](https://img.shields.io/badge/Kong_Gateway-003459?style=for-the-badge&logo=kong&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+## Experiência
 
-**Observabilidade**<br>
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Elastic](https://img.shields.io/badge/Elastic_Stack-005571?style=for-the-badge&logo=elastic&logoColor=white)
-![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
-![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
+| Período | Função | Onde |
+|---|---|---|
+| Mar 2020 – hoje | **Fundador e Engenheiro de Software**: consultoria, software sob encomenda, IA aplicada e produtos próprios | [ScriptSavvy](https://scriptsavvy.com.br) |
+| Jul 2026 – hoje | **Consultor Especialista em Gestão e Liderança e Desenvolvedor Python**: governança, automação e soluções com IA | Capco (Wipro Group), alocado na Petrobras |
+| Jul 2025 – Mai 2026 | **Especialista Desenvolvedor Node.js**: pagamentos e checkout em alta escala, com Kafka, antifraude e Pix | Meta, alocado na MadeiraMadeira |
+| Out 2024 – Jun 2025 | **Especialista Master PHP e Coordenador de Operações Técnicas**: modernização do EPROC, sistema de processo judicial eletrônico | Spassu, alocado no TJRJ |
+| Abr 2023 – Out 2024 | **Desenvolvedor PHP Sênior**: Portal de Financiamento Externo, integrado ao Banco Central | First Decision, alocado no Ministério da Economia |
+| Abr 2020 – Fev 2023 | **Desenvolvedor de Software**: sistema de Drawback para comércio exterior, com Laravel e NestJS | Axxin Data Intelligence |
+| Fev 2013 – Ago 2019 | **Líder Técnico e Desenvolvedor Fullstack**: sistemas internos de segurança e rastreamento em tempo real | Exército Brasileiro (ESA) |
+| Out 2009 – Jan 2013 | **Assistente de TI**: infraestrutura, redes e implantação da prova eletrônica do DETRAN-MG | UAI, Varginha/MG |
 
----
+A trajetória completa está no [meu currículo](https://scriptsavvy.com.br/curriculo).
 
-## 🤖 IA e agentes inteligentes
+## Tecnologias
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+| Área | O que uso |
+|---|---|
+| **Back-end** | **PHP, Laravel, Livewire** · Java, Spring Boot · Node.js, TypeScript, NestJS · Python, FastAPI · Go |
+| **IA** | LangChain · LangGraph · RAG · MCP · Claude · OpenAI · Gemini · Ollama |
+| **Dados** | PostgreSQL · MySQL/MariaDB · SQL Server · MongoDB · Redis · BigQuery |
+| **Mensageria** | Kafka · RabbitMQ · AWS SQS · MQTT · WebSocket |
+| **Cloud e DevOps** | AWS · Google Cloud · Docker · Kubernetes · Kong Gateway · GitLab CI · GitHub Actions |
+| **Observabilidade** | OpenTelemetry · Prometheus · Grafana · Elastic Stack · Datadog · Sentry |
+| **Mobile e front-end** | Flutter · React · Next.js · Tailwind CSS |
 
-- **Agentes:** fluxos multi-step e multi-agent com LangChain/LangGraph; padrões ReAct, Plan-and-Execute e Reflexion
-- **RAG e conhecimento:** embeddings, vector stores, gerenciamento de contexto e engenharia de prompt
-- **Tool use e MCP:** function calling, Model Context Protocol e orquestração de LLMs via API ou modelos locais (Ollama/GGUF)
+**Laboratório próprio de IA:** RTX 5090, i9-14900K e 64 GB de RAM, com modelos rodando localmente.
 
-> 🖥️ **Laboratório local:** Ubuntu 24.04 · Intel i9-14900K · 64 GB RAM · RTX 5090 · Ollama · Open WebUI · DeepSeek
-
----
-
-## 🛠️ Boas práticas e fundamentos
-
-`SOLID` `Clean Code` `DRY` `YAGNI` `Injeção de Dependência` `Design Patterns` `Testes unitários` `Testes de integração` `Refatoração` `RFCs` `Design Docs` `APIs REST (OpenAPI/Swagger)` `OAuth2` `JWT` `Idempotência` `Retry com backoff` `Graceful shutdown` `Event-driven` `Kanban` `Metodologias ágeis`
-
----
-
-## 🎓 Formação acadêmica
+## Formação
 
 | Período | Formação | Instituição |
 |---|---|---|
@@ -122,7 +87,7 @@ Uso IA generativa (LLMs, agentes, RAG e MCP) como ferramenta diária de engenhar
 | Out 2012 – Out 2015 | Graduação em Análise e Desenvolvimento de Sistemas | Unicesumar |
 
 <details>
-<summary><b>📚 Disciplinas concluídas na pós em IA Aplicada</b></summary>
+<summary><b>Disciplinas concluídas na pós em IA Aplicada, com média 10,0</b></summary>
 
 <br>
 
@@ -135,17 +100,20 @@ Uso IA generativa (LLMs, agentes, RAG e MCP) como ferramenta diária de engenhar
 - Ferramentas de IA para Gestão de Projetos
 - Arquitetura de Sistemas com IA
 - Processamento de Dados e Fine-Tuning de Modelos
+- Segurança e Governança em IA
+- Projeto Integrador (Capstone Project)
+- Carreira e Entrevistas para Engenheiros de IA Aplicada
+- 4ª Revolução Industrial e Tecnologias Emergentes
 
 </details>
 
 **Idiomas:** Português (nativo) · Inglês técnico (leitura e compreensão avançadas)
 
----
-
-## 📜 Certificações
+### Certificações
 
 | Certificado | Emissor | Data | Credencial |
 |---|---|---|---|
+| Python para Data Science | Coodesh | Nov 2026 | [Verificar](https://coodesh.com/share/certificates/d9b1d0d5-0ea6-4c7f-a67a-09dc9997a8ce) |
 | Team Kanban Practitioner (TKP) | Kanban University | Jul 2026 | [Verificar](https://kanban.university/kuapps/user/110621) |
 | Java Spring | Coodesh | Out 2026 | [Verificar](https://coodesh.com/share/certificates/e2a0e5b8-114d-4a67-8f2b-f23621042ca2) |
 | PHP | Coodesh | Out 2026 | [Verificar](https://coodesh.com/share/certificates/ea7fc47c-564e-4756-a13d-0fb83d9d8d46) |
@@ -153,31 +121,10 @@ Uso IA generativa (LLMs, agentes, RAG e MCP) como ferramenta diária de engenhar
 
 ---
 
-## 🚀 Projetos próprios
-
-| Projeto | Descrição | Stack |
-|---|---|---|
-| **[SorteLab](https://play.google.com/store/apps/details?id=com.scriptsavvy.sortelab)** | App de análise estatística de loterias na Google Play, com backend poliglota de 4 serviços orquestrados via Docker Compose | Flutter · Laravel 12 · FastAPI · Go · Redis · MQTT · Firebase |
-| **Flow Saboteurs** | Jogo de simulação de gestão e Kanban, com sabotador escondido no time e métricas reais de fluxo (WIP, tempo de ciclo, vazão). Em breve na Google Play (PT, EN e ES) | Flutter |
-
----
-
-## 📊 Métricas do GitHub
-
 <div align="center">
 
-<img height="180" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=CristianBernardes&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
-<img height="180" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CristianBernardes&theme=dracula&hide_border=true&layout=compact&langs_count=8&count_private=true&include_all_commits=true" />
+### Precisa de alguém que assuma o problema até a produção?
 
-<img alt="Sequência de contribuições" src="https://streak-stats.demolab.com/?user=CristianBernardes&theme=dracula&hide_border=true&locale=pt_BR" />
-
-</div>
-
----
-
-<div align="center">
-
-**Vamos construir algo bom, juntos?** 💬<br>
-[LinkedIn](https://www.linkedin.com/in/cristian-bernardes/)
+**[Vamos conversar no LinkedIn](https://www.linkedin.com/in/cristian-bernardes/)** ou por **[e-mail](mailto:cristian.aob@gmail.com)**
 
 </div>
